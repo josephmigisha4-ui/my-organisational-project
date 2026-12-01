@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volunteer | Migisha's GreenRoot Initiative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scrollProgress"></div>
+
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-mark">🌱</span> Migisha's GreenRoot</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="impact.html">Impact</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item mt-3 mt-lg-0"><a class="btn btn-primary-orange btn-sm px-4 py-2" href="volunteer.html">Join Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb small mb-3"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active">Volunteer</li></ol></nav>
+      <span class="eyebrow">Take Action</span>
+      <h1>Give a weekend, <span class="grad">grow a community</span></h1>
+      <p class="lead-body" style="max-width:700px;">Choose a role that fits you. Our coordinator will follow up with dates, location, and a short briefing before the activity.</p>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow justify-content-center">How It Works</span>
+        <h2 class="section-title">Four steps to <span class="grad">your first field day</span></h2>
+        <div class="title-underline mx-auto"></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3 reveal d-1"><div class="step-card"><span class="step-num">01</span><div class="info-icon">📝</div><h5 class="fw-bold">Register interest</h5><p class="lead-body">Tell us your name, email, and the kind of work you prefer.</p></div></div>
+        <div class="col-sm-6 col-lg-3 reveal d-2"><div class="step-card"><span class="step-num">02</span><div class="info-icon">📍</div><h5 class="fw-bold">Get matched</h5><p class="lead-body">We match you to a site with a need that fits your group size.</p></div></div>
+        <div class="col-sm-6 col-lg-3 reveal d-3"><div class="step-card"><span class="step-num">03</span><div class="info-icon">🧭</div><h5 class="fw-bold">Join the briefing</h5><p class="lead-body">A short orientation covers safety, tasks, and why they matter.</p></div></div>
+        <div class="col-sm-6 col-lg-3 reveal d-4"><div class="step-card"><span class="step-num">04</span><div class="info-icon">🌱</div><h5 class="fw-bold">See the result</h5><p class="lead-body">Plant, protect, and follow the site's progress after the day.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding soft">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="cta-wrap">
+            <div class="cta-card">
+              <div class="text-center mb-4">
+                <span class="eyebrow justify-content-center">Registration</span>
+                <h2 class="section-title">Volunteer or <span class="grad">request seedlings</span></h2>
+                <p class="lead-body mx-auto mb-0" style="max-width:540px;">Fill in the form and our coordinator will reach out with the next suitable activity.</p>
+              </div>
+              <form data-demo-form>
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label fw-semibold small">Full Name</label><input class="form-control" type="text" data-name placeholder="e.g. Sarah Namukasa" required></div>
+                  <div class="col-md-6"><label class="form-label fw-semibold small">Email Address</label><input class="form-control" type="email" placeholder="name@example.com" required></div>
+                  <div class="col-12"><label class="form-label fw-semibold small">How would you like to participate?</label>
+                    <select class="form-select" data-interest>
+                      <option value="Weekend Tree Planting Volunteer">Weekend Tree Planting Volunteer</option>
+                      <option value="School Nursery Partnership">School Nursery Partnership</option>
+                      <option value="Request Seedlings for My Farm">Request Seedlings for My Farm</option>
+                      <option value="Sponsor a Community Spring">Sponsor a Community Spring</option>
+                    </select>
+                  </div>
+                  <div class="col-12"><label class="form-label fw-semibold small">Message (Optional)</label><textarea class="form-control" rows="3" placeholder="Tell us your location or group size..."></textarea></div>
+                  <div class="col-12 d-grid mt-3"><button class="btn btn-primary-orange py-3" type="submit">Submit Registration →</button></div>
+                </div>
+              </form>
+              <div class="alert alert-success mt-4 d-none mb-0" data-form-alert role="alert"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <h2 class="section-title text-center mb-4">Common <span class="grad">questions</span></h2>
+          <div class="accordion" id="volunteerFaq">
+            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm"><h2 class="accordion-header"><button class="accordion-button rounded-4 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Do I need experience?</button></h2><div id="q1" class="accordion-collapse collapse show" data-bs-parent="#volunteerFaq"><div class="accordion-body text-muted">No. We give a short briefing on site, and experienced volunteers are always present.</div></div></div>
+            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm"><h2 class="accordion-header"><button class="accordion-button collapsed rounded-4 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Can a school or group join together?</button></h2><div id="q2" class="accordion-collapse collapse" data-bs-parent="#volunteerFaq"><div class="accordion-body text-muted">Yes. Tell us the group size in the message box and we will plan roles and materials.</div></div></div>
+            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm"><h2 class="accordion-header"><button class="accordion-button collapsed rounded-4 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q3">What should I bring?</button></h2><div id="q3" class="accordion-collapse collapse" data-bs-parent="#volunteerFaq"><div class="accordion-body text-muted">Water, sun protection, and comfortable clothes. Tools and seedlings are provided.</div></div></div>
+            <div class="accordion-item border-0 rounded-4 shadow-sm"><h2 class="accordion-header"><button class="accordion-button collapsed rounded-4 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Can I request seedlings for my farm?</button></h2><div id="q4" class="accordion-collapse collapse" data-bs-parent="#volunteerFaq"><div class="accordion-body text-muted">Yes. Choose the seedling option in the form and share your location and farm size.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding soft">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="eyebrow justify-content-center">Volunteer Stories</span>
+        <h2 class="section-title">A look at <span class="grad">field days</span></h2>
+        <div class="title-underline mx-auto"></div>
+      </div>
+      <div class="gallery-show reveal" data-slideshow>
+        <div class="gallery-frame">
+          <div class="gallery-slide active" style="background-image:url('assets/images/volunteers.webp');"></div>
+          <div class="gallery-slide" style="background-image:url('assets/images/planting.webp');"></div>
+          <div class="gallery-slide" style="background-image:url('assets/images/community.webp');"></div>
+          <div class="gallery-caption"><h5>Weekend teams</h5><p>Real work, shared with neighbours.</p></div>
+          <button class="gallery-arrow prev" type="button" data-prev aria-label="Previous slide">‹</button>
+          <button class="gallery-arrow next" type="button" data-next aria-label="Next slide">›</button>
+          <div class="gallery-dots" data-dots></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container position-relative text-center text-md-start">
+      <div class="row g-4 justify-content-between">
+        <div class="col-md-6 reveal"><h5 class="footer-brand mb-3">🌱 Migisha's GreenRoot Initiative</h5><p class="small">Every field day starts with someone deciding to take part.</p></div>
+        <div class="col-md-3 reveal d-1"><h6 class="text-white fw-bold mb-3">Explore</h6><div class="d-flex flex-column gap-2 small"><a class="footer-link" href="programs.html">Programs</a><a class="footer-link" href="gallery.html">Gallery</a><a class="footer-link" href="impact.html">Impact</a></div></div>
+        <div class="col-md-3 reveal d-2"><h6 class="text-white fw-bold mb-3">Contact</h6><p class="small mb-2">✉️ info@greenrootinitiative.org</p><p class="small mb-0">☎️ +256 700 123 456</p></div>
+      </div>
+      <hr class="border-secondary my-4 opacity-25"><p class="text-center small mb-0">&copy; 2026 Migisha's GreenRoot Initiative.</p>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top">↑</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
